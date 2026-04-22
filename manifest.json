@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "BanThat",
+  "version": "0.0.2",
+  "description": "不是廣告阻擋器。BanThat是檔案永久封鎖器，在進入頁面前就直接阻擋。",
+  "author": "cjzopen",
+  "default_locale": "zh_TW",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest",
+    "activeTab",
+    "contextMenus",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "BanThat"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}

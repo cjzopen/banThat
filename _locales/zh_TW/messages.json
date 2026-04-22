@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "Block File Extension",
+    "description": "The name of the extension"
+  },
+  "appDescription": {
+    "message": "Block unwanted resources by URL or right-click selection",
+    "description": "The description of the extension"
+  }
+}
